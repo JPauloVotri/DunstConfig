@@ -25,7 +25,7 @@
     highlight = "#2274d5, #82aad9"
 
     ### Text ###
-    font = Creato Display, Noto Color Emoji 10
+    font = Red Hat Display, Noto Color Emoji 10
     markup = full
     format = "<big><b>%s</b></big>\n%b"
     alignment = left
